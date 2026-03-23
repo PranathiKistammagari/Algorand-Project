@@ -1,0 +1,6 @@
+This project will implement a basic Algorand blockchain application.
+
+Planned Features:
+1. Smart contract creation
+2. Transaction simulation
+3. User interaction module
